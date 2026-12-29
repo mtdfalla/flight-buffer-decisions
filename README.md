@@ -92,4 +92,4 @@ To try the scripts without the downloads, run `python tests/make_synthetic.py` f
 
 ## Licence and citation
 
-MIT for the code. The flight and weather records come from public sources described in `data/README.md`. To cite the paper, see `CITATION.cff`.
+MIT for the code. The flight and weather records come from public sources described in `data/README.md`. The code is archived at https://doi.org/10.5281/zenodo.25758143, which always leads to the latest version. To cite the paper, see `CITATION.cff`.
