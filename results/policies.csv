@@ -1,0 +1,7 @@
+accounting,policy,median_buffer,saving_pct
+every_minute,stpn,22.8731,16.0298
+every_minute,lstm,22.428,16.4511
+every_minute,gcn,25.953,16.3588
+unused_minutes,stpn,23.575,21.814
+unused_minutes,lstm,23.1469,22.2905
+unused_minutes,gcn,26.7119,22.6268

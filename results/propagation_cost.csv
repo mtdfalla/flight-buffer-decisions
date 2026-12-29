@@ -1,0 +1,11 @@
+accounting,c_prop,median_buffer,saving_pct
+every_minute,0,16.598,-7.4619
+every_minute,20,19.5794,0.2022
+every_minute,50,21.6455,9.7035
+every_minute,80,22.8731,16.0298
+every_minute,120,23.9701,21.672
+unused_minutes,0,19.3503,-1.9064
+unused_minutes,20,21.0986,7.6245
+unused_minutes,50,22.5978,16.4139
+unused_minutes,80,23.575,21.814
+unused_minutes,120,24.497,26.4836

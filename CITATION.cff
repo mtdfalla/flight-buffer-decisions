@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "flight-buffer-decisions"
+abstract: "Code and audit data for 'Decision-Calibrated Graph Learning for Airline Schedule Buffering'."
+version: 1.0.0
+date-released: 2026-12-29
+authors:
+  - family-names: Abdelmagid
+    given-names: Mohamed
+    orcid: "https://orcid.org/0009-0000-2053-4374"
+repository-code: "https://github.com/mtdfalla/flight-buffer-decisions"
+license: MIT
+keywords:
+  - airline scheduling
+  - schedule buffers
+  - flight delay
+  - graph neural networks
+  - conformal prediction
+  - newsvendor
+preferred-citation:
+  type: conference-paper
+  title: "Decision-Calibrated Graph Learning for Airline Schedule Buffering"
+  authors:
+    - family-names: Abdelmagid
+      given-names: Mohamed
+      orcid: "https://orcid.org/0009-0000-2053-4374"
+  collection-title: "Proceedings of the 9th European International Conference on Industrial Engineering and Operations Management"
+  conference:
+    name: "9th European International Conference on Industrial Engineering and Operations Management"
+    city: "Barcelona"
+    country: ES
+    date-start: 2026-07-20
+    date-end: 2026-07-22
+  year: 2026
+  doi: "10.46254/EU09.20260214"
